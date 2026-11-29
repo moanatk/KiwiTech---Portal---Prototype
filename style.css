@@ -332,3 +332,128 @@ footer p {
         font-size: 24px;
     }
 }
+
+ABOUT PAGE
+
+body:has(.about-page) {
+    background-color: #f2f5ef;
+}
+
+.about-page {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.about-banner {
+    background: linear-gradient(135deg, #315c3b, #57894b);
+    color: white;
+    text-align: center;
+    padding: 65px 25px;
+    border-radius: 16px;
+    margin-bottom: 30px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+.about-banner h2 {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.about-banner p {
+    font-size: 17px;
+    line-height: 1.7;
+    max-width: 650px;
+    margin: auto;
+}
+
+.about-card {
+    background: white;
+    padding: 28px;
+    margin-bottom: 22px;
+    border-radius: 12px;
+    border-left: 5px solid #57894b;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.about-card h2 {
+    color: #315c3b;
+    margin-bottom: 12px;
+}
+
+.about-card p {
+    color: #4d584e;
+    line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+    .about-banner {
+        padding: 40px 20px;
+    }
+
+    .about-banner h2 {
+        font-size: 28px;
+    }
+
+    .about-page {
+        margin: 20px auto;
+    }
+}
+
+/* ABOUT PAGE TEXT COLOURS */
+
+/* Main portal heading */
+body:has(.about-page) header h1 {
+    color: #E8D7A8;
+}
+
+/* Connecting Our People tagline */
+body:has(.about-page) header p {
+    color: #F2F0E5;
+}
+
+/* Internal Staff Portal label */
+body:has(.about-page) header span {
+    color: #D8E5D1;
+}
+
+/* About KiwiTech Solutions title */
+.about-banner h2 {
+    color: #F0DDAA;
+}
+
+/* Small writing underneath the title */
+.about-banner p {
+    color: #F5F2E9;
+}
+
+
+/* ABOUT PAGE HEADER REFINEMENT */
+
+body:has(.about-page) header {
+    text-align: center;
+    padding: 38px 20px;
+}
+
+body:has(.about-page) header h1 {
+    color: #E8D7A8;
+    font-size: 34px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+body:has(.about-page) header p {
+    color: #F5F2E9;
+    font-size: 16px;
+    margin: 0 0 16px;
+    letter-spacing: 0.5px;
+}
+
+body:has(.about-page) header span {
+    display: inline-block;
+    color: #D8E5D1;
+    font-size: 11px;
+    letter-spacing: 3px;
+    border-top: 1px solid rgba(255,255,255,0.35);
+    padding-top: 12px;
+}
