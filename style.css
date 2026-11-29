@@ -1,0 +1,334 @@
+/* =========================
+   KIWI TECH PORTAL
+   Main Styles
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f3f6f4;
+    color: #29352f;
+    line-height: 1.7;
+}
+
+/* =========================
+   HEADER BANNER
+========================= */
+
+.banner {
+    background: linear-gradient(135deg, #163d30, #28664d);
+    color: white;
+    text-align: center;
+    padding: 75px 20px;
+    border-bottom: 5px solid #a8c7a9;
+}
+
+.banner h1 {
+    font-size: 42px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.banner p:first-of-type {
+    font-size: 13px;
+    letter-spacing: 4px;
+    font-weight: bold;
+    color: #c6dfca;
+}
+
+.banner p:last-of-type {
+    margin-top: 12px;
+    font-size: 16px;
+    color: #e0ebe3;
+}
+
+/* =========================
+   NAVIGATION BAR
+========================= */
+
+nav {
+    background-color: #ffffff;
+    padding: 18px 15px;
+    text-align: center;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    color: #285640;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0 18px;
+    transition: color 0.2s ease;
+}
+
+nav a:hover {
+    color: #9b754b;
+}
+
+/* =========================
+   MAIN CONTENT
+========================= */
+
+main {
+    max-width: 1150px;
+    margin: 40px auto;
+    padding: 0 25px;
+}
+
+section {
+    background-color: #ffffff;
+    padding: 35px;
+    margin-bottom: 30px;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(25, 55, 40, 0.06);
+}
+
+section h2 {
+    color: #245c46;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+section > p {
+    color: #68756d;
+    margin-bottom: 15px;
+}
+
+/* =========================
+   WELCOME SECTION
+========================= */
+
+.welcome {
+    text-align: center;
+    padding: 55px 35px;
+    border-top: 4px solid #4b8060;
+}
+
+.welcome h2 {
+    font-size: 30px;
+}
+
+.welcome p {
+    max-width: 700px;
+    margin: 12px auto 0;
+    color: #68756d;
+}
+
+/* =========================
+   BRANCH CARDS
+========================= */
+
+.branch-container {
+    display: flex;
+    gap: 22px;
+    margin-top: 25px;
+}
+
+.branch-card {
+    flex: 1;
+    background: #edf4ee;
+    padding: 30px 20px;
+    border-radius: 12px;
+    text-align: center;
+    border-bottom: 4px solid #4b8060;
+    transition: transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.branch-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(25, 55, 40, 0.12);
+}
+
+.branch-card h3 {
+    color: #245c46;
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.branch-card p {
+    color: #68756d;
+    font-size: 14px;
+}
+
+/* =========================
+   IT SUPPORT CENTRE
+========================= */
+
+.support-container {
+    display: flex;
+    gap: 22px;
+    margin-top: 25px;
+}
+
+.support-card {
+    flex: 1;
+    background-color: #f0f5f1;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e0e9e1;
+    transition: transform 0.2s ease;
+}
+
+.support-card:hover {
+    transform: translateY(-4px);
+}
+
+.support-card h3 {
+    color: #245c46;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.support-card p {
+    color: #68756d;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.support-card a {
+    display: inline-block;
+    background-color: #245c46;
+    color: white;
+    padding: 9px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.support-card a:hover {
+    background-color: #163d30;
+}
+
+/* =========================
+   RESOURCE LIBRARY
+========================= */
+
+.resource-list {
+    list-style: none;
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.resource-list li {
+    background-color: #edf4ee;
+    border-radius: 9px;
+    padding: 17px 20px;
+    border-left: 4px solid #4b8060;
+    transition: background-color 0.2s ease;
+}
+
+.resource-list li:hover {
+    background-color: #dfece1;
+}
+
+.resource-list a {
+    color: #245c46;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.resource-list a:hover {
+    text-decoration: underline;
+}
+
+/* =========================
+   ANNOUNCEMENTS
+========================= */
+
+.announcement-card {
+    background-color: #f0f5f1;
+    padding: 23px;
+    margin-top: 18px;
+    border-radius: 10px;
+    border-left: 5px solid #4b8060;
+}
+
+.announcement-card h3 {
+    color: #245c46;
+    margin-bottom: 10px;
+}
+
+.announcement-card p {
+    color: #68756d;
+    font-size: 14px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background-color: #163d30;
+    color: #e5eee7;
+    text-align: center;
+    padding: 28px 15px;
+    margin-top: 50px;
+}
+
+footer p {
+    font-size: 13px;
+    margin: 4px;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 750px) {
+
+    .banner {
+        padding: 50px 15px;
+    }
+
+    .banner h1 {
+        font-size: 30px;
+    }
+
+    nav {
+        position: static;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px 10px;
+    }
+
+    main {
+        padding: 0 15px;
+    }
+
+    section {
+        padding: 25px 20px;
+    }
+
+    .branch-container,
+    .support-container {
+        flex-direction: column;
+    }
+
+    .resource-list {
+        grid-template-columns: 1fr;
+    }
+
+    .welcome h2 {
+        font-size: 24px;
+    }
+}
